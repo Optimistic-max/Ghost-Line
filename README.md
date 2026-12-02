@@ -2,7 +2,7 @@
 
 **Same ride, longer wait.** Baltimore's 1938 No. 21 trackless trolley, raced against today's scheduled bus between the same two corners, walking included.
 
-**Site:** https://optimistic-max.github.io/Ghost-Line/ · Kiroween 2026, Resurrection category
+**Site:** https://optimistic-max.github.io/Ghost-Line/ · **Video:** https://youtu.be/2CFnRm56D18 · Kiroween 2026, Resurrection category
 
 ![The race screen: the 1938 trolley beats today's bus from Preston & Caroline to Aliceanna & Bond](docs/images/race-screen.png)
 

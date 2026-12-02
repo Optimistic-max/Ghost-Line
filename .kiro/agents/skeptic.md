@@ -26,7 +26,8 @@ Check every number, date, time, count, name of a source and factual sentence in 
 6. film/notes.md and film/qa/ (the race film in the video: its final take, length, Google-tile footage, on-screen caption and credits, and its timing and render checks in film/qa/timing.json).
 7. web/src/format/rounding.ts and docs/planning/screen-brief.md section 2.10 (how the screen rounds a race's parts so they add up to its shown total).
 8. web/src/styles/map.css and .kiro/specs/ghost-cars/requirements.md and design.md (the ghost cars: how they look, when they show, and the counter).
-9. For bus trips and bus times: the ghostline-gtfs tools. Call `feed_info` once to see the feed, then `trips_serving(stop_a, stop_b, date, after, before)`. Take the two stop ids from the evidence files (a race file lists board and alight stop ids and names). Never take a stop id from memory. If you cannot find the stop ids for a claim in the evidence, the claim is UNSOURCED. If a tool returns an error, quote the error and mark the claim UNSOURCED. Never retry with a guessed value.
+9. .kiro/agents/skeptic.md (this file: the Skeptic's own tools and rules), .kiro/specs/race-screen/requirements.md and .kiro/specs/story-layer/requirements.md (requirement numbers such as keyboard reach and the aria-live announcement). Read all three every time.
+10. For bus trips and bus times: the ghostline-gtfs tools. Call `feed_info` once to see the feed, then `trips_serving(stop_a, stop_b, date, after, before)`. Take the two stop ids from the evidence files (a race file lists board and alight stop ids and names). Never take a stop id from memory. If you cannot find the stop ids for a claim in the evidence, the claim is UNSOURCED. If a tool returns an error, quote the error and mark the claim UNSOURCED. Never retry with a guessed value.
 
 The product honesty rules in .kiro/steering/product.md are evidence too (see below).
 

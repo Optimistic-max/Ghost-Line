@@ -6,14 +6,14 @@ At 10:00, Baltimore's 1938 No. 21 trackless trolley, an electric bus that ran on
 
 Ghost Line brings back Baltimore's 1938 No. 21 trackless trolley and races its timetable, minute by minute, against today's scheduled bus between the same two corners, walking included. Today's riders at these corners have the CityLink Lime, on the weekday schedule as of Nov 4, 2026.
 
-**Category:** Resurrection · **Built with:** Kiro · **Site:** https://optimistic-max.github.io/Ghost-Line/ · **Code:** https://github.com/Optimistic-max/Ghost-Line
+**Category:** Resurrection · **Built with:** Kiro · **Site:** https://optimistic-max.github.io/Ghost-Line/ · **Video:** https://youtu.be/2CFnRm56D18 · **Code:** https://github.com/Optimistic-max/Ghost-Line
 
 ## What it found
 
 - **Same ride, longer wait.** Across this line's 20 pairs of corners, the 1938 trolley gets there first in 5,582 of 5,666 scheduled races. Today wins 25, and 59 are photo finishes (under a minute apart).
 - **The ride is not the problem.** On 17 of the 20 pairs today's scheduled ride is about as long as in 1938; on 3 it is faster.
 - **The wait is.** In the lead race at 10:00 the trolley passenger waits 6 minutes and today's passenger waits 31. In the covered 1938 midday timetable a car was scheduled at Preston & Caroline every 7 or 8 minutes. For these corners and this direction, today's one-seat buses are scheduled 34 to 39 minutes apart.
-- **Ghost cars.** While today's passenger waits for the 10:32 bus, the other scheduled 1938 cars run down the route as faint trolleys, and a counter adds them up: four were scheduled past this corner before today's bus leaves.
+- **Ghost cars.** While today's passenger waits for the 10:32 bus, the other scheduled 1938 cars run down the route as faint trolleys. A counter adds up every 1938 car scheduled past this corner, the rider's own included: four before today's bus leaves.
 - **A win for today looks exactly like a win for 1938.** "Show a race today wins" walks through all 25.
 
 Two public datasets, joined: the **MDOT MTA local bus GTFS feed** (version 20260821, pinned by its SHA-256) and the **No. 21 guide, effective March 6, 1938**, a scan published by Digital Maryland. Street shapes come from OpenStreetMap.
